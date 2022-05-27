@@ -9,3 +9,5 @@
    * "They saved my life in New York!" ⭐️ ⭐️ ⭐️ ⭐️ ⭐️  -Dave the Hotdog stand guy
 
 [Db Schema](https://github.com/Shin-Jae/yelp-squad/wiki/Database-Schema)
+
+[Feature List](https://github.com/Shin-Jae/yelp-squad/wiki/Feature-List)
